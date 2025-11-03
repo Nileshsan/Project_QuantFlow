@@ -1,0 +1,30 @@
+{
+    "name": "Project_QuantFlow",
+    "tagline": "Professional Quantitative Trading Platform",
+    "description": "A professional-grade Python quantitative trading platform for developing and backtesting systematic trading strategies. Features momentum and mean-reversion strategies, high-performance vectorized backtesting, advanced risk management, and comprehensive performance analytics.",
+    "topics": [
+        "python",
+        "quantitative-finance",
+        "trading-strategies",
+        "backtesting",
+        "momentum-trading",
+        "mean-reversion",
+        "algorithmic-trading",
+        "risk-management",
+        "financial-analysis",
+        "systematic-trading"
+    ],
+    "demo": "examples/run_example.py",
+    "features": [
+        "🚀 Momentum & mean-reversion strategies",
+        "📊 High-performance vectorized backtesting",
+        "💹 Advanced risk management & analytics",
+        "⚡ Numba-accelerated computations",
+        "📈 Parameter optimization & regime analysis"
+    ],
+    "badges": [
+        "![Python](https://img.shields.io/badge/Python-3.8%2B-blue)",
+        "![License](https://img.shields.io/badge/License-MIT-green)",
+        "![Status](https://img.shields.io/badge/Status-Beta-yellow)"
+    ]
+}
