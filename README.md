@@ -1,6 +1,6 @@
 # Project QuantFlow 📈
 
-![Python](https://img.shields.io/badge/Python-3.8%2B-blue)
+![Python](https://img.shields.io/badge/Python-3.12%2B-blue)
 ![License](https://img.shields.io/badge/License-MIT-green)
 ![Testing](https://img.shields.io/badge/Tests-Passing-brightgreen)
 ![Status](https://img.shields.io/badge/Status-Beta-yellow)
